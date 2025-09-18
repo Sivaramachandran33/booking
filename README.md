@@ -1,6 +1,6 @@
-### booking
+### Booking
 
-bookking ticket for travelers and explorer
+booking for ticket
 
 ### Installation
 

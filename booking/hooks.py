@@ -1,7 +1,7 @@
 app_name = "booking"
-app_title = "booking"
+app_title = "Booking"
 app_publisher = "siva"
-app_description = "bookking ticket for travelers and explorer"
+app_description = "booking for ticket"
 app_email = "sivarama123@gmail.com"
 app_license = "unlicense"
 
@@ -15,7 +15,7 @@ app_license = "unlicense"
 # 	{
 # 		"name": "booking",
 # 		"logo": "/assets/booking/logo.png",
-# 		"title": "booking",
+# 		"title": "Booking",
 # 		"route": "/booking",
 # 		"has_permission": "booking.api.permission.has_app_permission"
 # 	}
