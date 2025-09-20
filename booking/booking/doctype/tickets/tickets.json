@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{Ticket Booked}-{DD}-{MM}-{YY}-{####}",
+ "creation": "2025-09-18 11:40:15.750483",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "passenger_name",
+  "flight_name",
+  "seat_number",
+  "class",
+  "number_of_ticket"
+ ],
+ "fields": [
+  {
+   "fieldname": "passenger_name",
+   "fieldtype": "Link",
+   "label": "Passenger name",
+   "options": "Passenger"
+  },
+  {
+   "fieldname": "flight_name",
+   "fieldtype": "Link",
+   "label": "Flight Name",
+   "options": "Flight"
+  },
+  {
+   "fieldname": "seat_number",
+   "fieldtype": "Int",
+   "label": "Seat number"
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Select",
+   "label": "Class",
+   "options": "Business Class\nNormal Class\nFirst Class"
+  },
+  {
+   "fieldname": "number_of_ticket",
+   "fieldtype": "Int",
+   "label": "Number of Ticket"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-19 16:51:14.809675",
+ "modified_by": "Administrator",
+ "module": "Booking",
+ "name": "Tickets",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

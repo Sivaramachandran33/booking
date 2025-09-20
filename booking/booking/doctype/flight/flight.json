@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{FLIGHT}-{####}",
+ "creation": "2025-09-18 10:32:43.621229",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "flight_name",
+  "flight_source",
+  "depature",
+  "destination",
+  "per_distance",
+  "per_km_amount",
+  "calculate_fare"
+ ],
+ "fields": [
+  {
+   "fieldname": "flight_name",
+   "fieldtype": "Data",
+   "label": "Flight Name"
+  },
+  {
+   "fieldname": "flight_source",
+   "fieldtype": "Select",
+   "label": "Flight Source",
+   "options": "AC\nNon Ac"
+  },
+  {
+   "fieldname": "depature",
+   "fieldtype": "Data",
+   "label": "Depature"
+  },
+  {
+   "fieldname": "destination",
+   "fieldtype": "Data",
+   "label": "Destination"
+  },
+  {
+   "fieldname": "per_distance",
+   "fieldtype": "Int",
+   "label": "Per Distance"
+  },
+  {
+   "fieldname": "per_km_amount",
+   "fieldtype": "Int",
+   "label": "Per km Amount"
+  },
+  {
+   "fieldname": "calculate_fare",
+   "fieldtype": "Currency",
+   "label": "Calculate Fare"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-19 11:23:27.399030",
+ "modified_by": "Administrator",
+ "module": "Booking",
+ "name": "Flight",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "flight_name",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

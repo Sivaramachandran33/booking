@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{Reservation}-{####}",
+ "creation": "2025-09-18 10:54:22.189865",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_esrp",
+  "amended_from",
+  "passenger_name",
+  "flight_name",
+  "journey_date",
+  "mode_of_payment",
+  "calculate_fare",
+  "total_amount",
+  "ticket_id",
+  "no_of_ticket"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_esrp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Reservation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "passenger_name",
+   "fieldtype": "Link",
+   "label": "Passenger Name",
+   "options": "Passenger"
+  },
+  {
+   "fieldname": "flight_name",
+   "fieldtype": "Link",
+   "label": "Flight Name",
+   "options": "Flight"
+  },
+  {
+   "fieldname": "journey_date",
+   "fieldtype": "Datetime",
+   "label": "Journey Date"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Select",
+   "label": "Mode of Payment",
+   "options": "UPI\nCARD\nCASH"
+  },
+  {
+   "fieldname": "calculate_fare",
+   "fieldtype": "Currency",
+   "label": "Calculate Fare"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "fieldname": "ticket_id",
+   "fieldtype": "Link",
+   "label": "Ticket Id",
+   "options": "Tickets"
+  },
+  {
+   "fetch_from": "ticket_id.number_of_ticket",
+   "fieldname": "no_of_ticket",
+   "fieldtype": "Int",
+   "label": "No of Ticket"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-19 17:02:49.171293",
+ "modified_by": "Administrator",
+ "module": "Booking",
+ "name": "Reservation",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
